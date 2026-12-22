@@ -62,3 +62,4 @@ Register your repository in the Repositories panel on day one and let the index 
 Tabby ML is an open source project distributed under its own license terms. Model weights and third party components carry their own licenses. Product names and trademarks belong to their respective owners. This page is an independent write-up and is not affiliated with the Tabby ML maintainers.
 
 <!-- m:95efc932cd -->
+
